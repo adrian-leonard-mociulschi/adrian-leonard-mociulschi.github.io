@@ -12,7 +12,7 @@
     <category>Metacultură</category>
     <category>Jurnalism</category>
     <pubDate>Sun, 27 Apr 2026 21:45:00 GMT</pubDate>
-    <lastBuildDate>Mon, 14 December 2026 12:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 December 2026 12:45:00 GMT</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://adrian-leonard-mociulschi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 
@@ -26,7 +26,51 @@
 
        <!-- Listă Articole -->
 
-       <!-- Stiripesurse.ro - 29 Noiembrie, 2026 (Dumunică) -->
+       <!-- Stiripesurse.ro - 30 Noiembrie, 2026 (Luni) -->
+       <item>
+  <title>EXCLUSIV | Fost Ambasador SUA despre dosarul fierbinte al Africii de Nord: „Ar putea ajunge în Europa fără a construi nici măcar o singură piesă nouă de infrastructură” - stiripesurse.ro</title>
+  <link>https://www.stiripesurse.ro/exclusiv-fost-ambasador-sua-despre-dosarul-fierbinte-al-africii-de-nord-ar-putea-ajunge-in-europa-fara-a-construi-nici-macar-o-singura-piesa-noua-de-infrastructura_3941026</link>
+  <guid isPermaLink="false">dosarul-fierbinte-al-africii-v2</guid>
+  <pubDate>Mon, 30 November 2026 12:45:00 GMT</pubDate>
+
+  <author>Adrian Leonard Mociulschi</author>
+  <category>Exclusiv</category>
+  <category>Interviu</category>
+
+  <tags>Algeria, gaze naturale Europa, Rusia, securitate energetică, Atlantic Council, Dr. Adrian Leonard Mociulschi, STIRIPESURSE.RO</tags>
+
+  <description><![CDATA[
+    <strong>Fost ambasador SUA: Algeria devine actor-cheie pentru energia Europei și reduce dependența de Rusia</strong><br/>
+    <img src="https://adrian-leonard-mociulschi.github.io/assets/img/slug-512.jpg" alt="Adrian Leonard Mociulschi" width="512" height="512" />
+  ]]></description>
+
+  <content:encoded><![CDATA[
+    <p><strong>Poate Algeria să ajute Europa să reducă dependența de gazul rusesc fără conducte noi?</strong> 
+       Fostul ambasador al SUA la Alger, Elizabeth Moore Aubin, vorbește despre energia Africii de Nord, 
+       gazele de șist, Rusia, NATO și viitorul diplomației într-un interviu exclusiv pentru STIRIPESURSE.RO.
+     </p>
+    <p>
+      <img src="https://adrian-leonard-mociulschi.github.io/assets/img/slug-1200.jpg"
+           alt="Adrian Leonard Mociulschi"
+           width="1200" height="1200" />
+    </p>
+  ]]></content:encoded>
+
+  <!-- Enclosure for maximum compatibility with RSS readers like Inoreader and Feedly -->
+  <enclosure url="https://adrian-leonard-mociulschi.github.io/assets/img/slug-1200.jpg" type="image/jpeg" length="0" />
+
+  <media:thumbnail url="https://adrian-leonard-mociulschi.github.io/assets/img/slug-512.jpg" width="512" height="512" />
+
+  <media:content url="https://adrian-leonard-mociulschi.github.io/assets/img/slug-512.jpg"  medium="image" width="512"  height="512"  type="image/jpeg" />
+  <media:content url="https://adrian-leonard-mociulschi.github.io/assets/img/slug-800.jpg"  medium="image" width="800"  height="800"  type="image/jpeg" />
+  <media:content url="https://adrian-leonard-mociulschi.github.io/assets/img/slug-1200.jpg" medium="image" width="1200" height="1200" type="image/jpeg" />
+
+  <media:content url="https://adrian-leonard-mociulschi.github.io/assets/img/slug-512.webp"  medium="image" width="512"  height="512"  type="image/webp" />
+  <media:content url="https://adrian-leonard-mociulschi.github.io/assets/img/slug-800.webp"  medium="image" width="800"  height="800"  type="image/webp" />
+  <media:content url="https://adrian-leonard-mociulschi.github.io/assets/img/slug-1200.webp" medium="image" width="1200" height="1200" type="image/webp" />
+</item>
+
+       <!-- Stiripesurse.ro - 29 Noiembrie, 2026 (Duminică) -->
        <item>
   <title>Cine decide pentru tine când nu mai poți decide singur? Victor Marcusohn explică unde se termină protecția și începe intervenția statului - stiripesurse.ro</title>
   <link>https://www.stiripesurse.ro/cine-decide-pentru-tine-cand-nu-mai-poti-decide-singur-victor-marcusohn-explica-unde-se-termina-protectia-si-incepe-interventia-statului_3940706</link>
